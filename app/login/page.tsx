@@ -42,12 +42,12 @@ export default function LoginPage() {
                         <div className="bg-emerald-500 p-3 rounded-2xl">
                             <Sprout size={40} className="text-white" />
                         </div>
-                        <h2 className="text-4xl font-bold tracking-tight">AgriSmart AI</h2>
+                        <h2 className="text-4xl font-bold tracking-tight">RootLogiTech</h2>
                     </div>
-                    <p className="text-emerald-100 text-xl max-w-md leading-relaxed">
-                        Precision farming powered by real-time data and autonomous intelligence.
-                    </p>
-                    <div className="mt-12 space-y-6">
+                    <h3 className="text-3xl font-light mb-6 leading-tight">
+                        Cultivating the <span className="font-semibold text-emerald-400">Future of Farming</span>
+                    </h3>
+                    {/* <div className="mt-12 space-y-6">
                         <div className="flex items-center gap-4 text-emerald-200/80">
                             <div className="h-1 w-12 bg-emerald-500 rounded-full"></div>
                             <span>AI-Driven Yield Forecasting</span>
@@ -56,7 +56,7 @@ export default function LoginPage() {
                             <div className="h-1 w-12 bg-emerald-500 rounded-full"></div>
                             <span>Autonomous Drone Monitoring</span>
                         </div>
-                    </div>
+                    </div> */}
                 </div>
                 {/* Bottom decorative gradient */}
                 <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-emerald-950/50 to-transparent"></div>

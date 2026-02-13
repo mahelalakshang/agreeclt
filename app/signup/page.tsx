@@ -53,18 +53,18 @@ export default function SignupPage() {
                 </div>
 
                 <div className="relative z-10 p-12 text-white">
-                    <div className="flex items-center gap-3 mb-8">
-                        <div className="bg-emerald-500 p-3 rounded-2xl shadow-lg shadow-emerald-500/20">
+                    <div className="flex items-center gap-3 mb-6">
+                        <div className="bg-emerald-500 p-3 rounded-2xl">
                             <Sprout size={40} className="text-white" />
                         </div>
-                        <h2 className="text-4xl font-extrabold tracking-tight">AgriSmart AI</h2>
+                        <h2 className="text-4xl font-bold tracking-tight">RootLogiTech</h2>
                     </div>
 
                     <h3 className="text-3xl font-light mb-6 leading-tight">
                         Cultivating the <span className="font-semibold text-emerald-400">Future of Farming</span>
                     </h3>
 
-                    <div className="space-y-6 max-w-sm">
+                    {/* <div className="space-y-6 max-w-sm">
                         <div className="flex gap-4 items-start">
                             <div className="mt-1 bg-emerald-800 p-1 rounded-full">
                                 <Leaf size={16} className="text-emerald-400" />
@@ -77,7 +77,7 @@ export default function SignupPage() {
                             </div>
                             <p className="text-emerald-100/80">Automated pest detection and autonomous drone integration.</p>
                         </div>
-                    </div>
+                    </div> */}
                 </div>
 
                 {/* Bottom Graphic */}
